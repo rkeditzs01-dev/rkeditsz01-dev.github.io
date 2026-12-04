@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}</style>
+<title>Raunak Kumar Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an engineering drawing sheet. Name and title block, a truss spanning the B.Tech years, education, interests. */
+:root{--bg:#eef2f6;--sheet:#f9fbfd;--ink:#102a43;--soft:#4a6177;--line:#b9c9d8;--grid:rgba(16,42,67,.055);--mark:#c2480c;
+--display:"Archivo","Arial Black",sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1f36;--sheet:#102944;--ink:#e6f0fa;--soft:#a5bdd4;--line:#33557a;--grid:rgba(190,220,250,.065);--mark:#ffa45c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1f36;--sheet:#102944;--ink:#e6f0fa;--soft:#a5bdd4;--line:#33557a;--grid:rgba(190,220,250,.065);--mark:#ffa45c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg) linear-gradient(var(--grid) 1px,transparent 1px) 0 0/24px 24px;color:var(--ink);font:16px/1.65 var(--body);
+padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:920px;margin:0 auto;padding-block:20px 48px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font:500 13px var(--mono);padding-bottom:14px;border-bottom:1px solid var(--line)}
+nav div{display:flex;gap:18px;flex-wrap:wrap}
+a{color:inherit;text-decoration:none}
+nav a:hover{color:var(--mark)}
+a:focus-visible{outline:2px solid var(--mark);outline-offset:3px}
+header{padding:56px 0 24px}
+h1{font:800 clamp(2.5rem,10vw,6rem)/.95 var(--display);font-stretch:125%;text-transform:uppercase;margin:0 0 20px;letter-spacing:-.01em}
+h1 span{display:block}
+h1 span+span{color:var(--mark)}
+.lead{font-size:1.15rem;max-width:54ch;margin:0;color:var(--soft)}
+figure{margin:32px 0 0}
+svg{display:block;width:100%;height:auto}
+figcaption{font:13px var(--mono);color:var(--soft);margin-top:8px}
+.block{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--ink);border:1px solid var(--ink);margin:32px 0 0}
+.block div{background:var(--sheet);padding:12px 14px;min-width:0}
+dt{font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+dd{margin:4px 0 0;font-weight:600;line-height:1.4}
+section{padding-top:64px;scroll-margin-top:16px}
+h2{font:700 1.6rem/1.2 var(--display);font-stretch:115%;margin:0 0 22px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+p{max-width:65ch;margin:0 0 14px}
+.edu{list-style:none;margin:0;padding:0}
+.edu li{display:grid;grid-template-columns:130px 1fr auto;gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.when{font:500 14px var(--mono);color:var(--mark)}
+h3{font:600 1.1rem/1.35 var(--body);margin:0 0 4px}
+.edu p{margin:0;color:var(--soft)}
+.score{font:700 1.5rem var(--display);font-stretch:115%;align-self:start}
+.tag{font:500 13px var(--mono);border:1px solid var(--mark);color:var(--mark);padding:2px 10px;align-self:start}
+.interests{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.interests article{grid-column:span 2;background:var(--sheet);border:1px solid var(--line);padding:20px}
+.interests article.wide{grid-column:span 3}
+.interests p{margin:0;color:var(--soft)}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:16px;font:13px var(--mono);color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (max-width:640px){
+header{padding-top:36px}
+.block{grid-template-columns:1fr 1fr}
+.edu li{grid-template-columns:1fr}
+.score,.tag{justify-self:start}
+.interests article,.interests article.wide{grid-column:1/-1}
+}
+.bar{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);height:3px;background:var(--mark);transform:scaleX(0);transform-origin:left;z-index:20}
+.ch{display:inline-block;animation:rise .8s cubic-bezier(.2,1.4,.4,1) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(.6em) rotate(8deg)}}
+.lead{animation:up .8s .7s backwards}
+.typing{font:500 15px var(--mono);margin:16px 0 0;min-height:1.65em}
+.typing b{color:var(--mark);font-weight:500}
+.typing b::after{content:"";display:inline-block;width:.55em;height:1.1em;margin-left:3px;vertical-align:text-bottom;background:var(--mark);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.draw{stroke-dasharray:1;animation:draw 1.8s .4s ease-in-out backwards}
+.d2{animation-delay:1.4s}
+@keyframes draw{from{stroke-dashoffset:1}}
+.truck{opacity:0;animation:drive 7s 2.4s linear infinite}
+@keyframes drive{0%{transform:translateX(40px);opacity:0}8%,92%{opacity:1}100%{transform:translateX(700px);opacity:0}}
+.block div{animation:up .6s backwards;animation-delay:1s}
+.block div:nth-child(2){animation-delay:1.15s}
+.block div:nth-child(3){animation-delay:1.3s}
+.block div:nth-child(4){animation-delay:1.45s}
+.ticker{overflow:hidden;border-block:2px solid var(--ink);margin-top:48px;padding-block:10px;font:700 1.1rem var(--display);font-stretch:115%;text-transform:uppercase;white-space:nowrap}
+.ticker div{display:flex;width:max-content;animation:slide 22s linear infinite}
+.ticker span{padding-right:32px}
+.ticker i{font-style:normal;color:var(--mark);padding-left:32px}
+@keyframes slide{to{transform:translateX(-50%)}}
+.interests article{position:relative;transition:transform .25s,border-color .25s,box-shadow .25s;background:radial-gradient(220px circle at var(--x,-300px) var(--y,-300px),color-mix(in srgb,var(--mark) 18%,transparent),transparent 70%),var(--sheet)}
+.interests article:hover{transform:translateY(-6px);border-color:var(--mark);box-shadow:6px 6px 0 var(--mark)}
+.edu li{transition:padding-left .25s}
+.edu li:hover{padding-left:12px}
+.motion{font:500 13px var(--mono);color:var(--ink);background:var(--sheet);border:1px solid var(--line);padding:4px 12px;cursor:pointer}
+.motion:focus-visible{outline:2px solid var(--mark);outline-offset:3px}
+.paused *,.paused *::after{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}.truck,.motion{display:none}}
+</style>
+
+<div class="bar" aria-hidden="true"></div>
+<div class="wrap">
+<nav aria-label="Main"><a href="#top">Raunak Kumar</a><div><a href="#about">About</a><a href="#education">Education</a><a href="#interests">Interests</a></div></nav>
+
+<header id="top">
+<h1><span>Raunak</span><span>Kumar</span></h1>
+<p class="lead">Civil engineering student from Gayaji, Bihar, curious about AI, emerging technology and science.</p>
+<p class="typing">Exploring: <b id="word">Artificial Intelligence</b></p>
+<figure>
+<svg viewBox="0 0 800 170" role="img" aria-label="Truss bridge spanning the B.Tech batch from 2026 to 2030">
+<g fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round">
+<path class="draw" pathLength="1" d="M40 110H760M40 110L130 30H670L760 110"/>
+<path class="draw d2" pathLength="1" d="M130 30V110M220 30V110M310 30V110M400 30V110M490 30V110M580 30V110M670 30V110M130 30L220 110L310 30L400 110L490 30L580 110L670 30"/>
+<path d="M40 110L24 130H56ZM760 110L744 130H776Z"/>
+</g>
+<g class="truck" fill="var(--mark)"><path d="M0 80H38V102H0ZM41 87H52L60 95V102H41Z"/><g fill="var(--ink)"><circle cx="11" cy="104" r="6"/><circle cx="49" cy="104" r="6"/></g></g>
+<path d="M40 150H760M40 140V160M220 144V156M400 144V156M580 144V156M760 140V160" stroke="var(--mark)" stroke-width="1.5" fill="none"/>
+<g fill="var(--ink)"><circle cx="40" cy="110" r="5"/><circle cx="760" cy="110" r="5"/></g>
+</svg>
+<div style="display:flex;justify-content:space-between;font:500 13px var(--mono);color:var(--mark)"><span>2026</span><span>2028</span><span>2030</span></div>
+<figcaption>Span: B.Tech in Civil Engineering, batch 2026–30</figcaption>
+</figure>
+<dl class="block">
+<div><dt>Name</dt><dd>Raunak Kumar</dd></div>
+<div><dt>Profession</dt><dd>Student</dd></div>
+<div><dt>Branch</dt><dd>Civil Engineering</dd></div>
+<div><dt>Hometown</dt><dd>Gayaji, Bihar 823003</dd></div>
+</dl>
+</header>
+
+<div class="ticker" aria-hidden="true"><div id="track"><span>Artificial Intelligence<i>+</i></span><span>Emerging Tech<i>+</i></span><span>Science<i>+</i></span><span>Civil Engineering<i>+</i></span></div></div>
+
+<main>
+<section id="about">
+<h2>About me</h2>
+<p>I am Raunak Kumar, a B.Tech Civil Engineering student at the School of Studies and Technology, GGV, Bilaspur, Chhattisgarh. My home is Gayaji, Bihar.</p>
+<p>Alongside engineering, I like exploring artificial intelligence, new technologies and science.</p>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<ol class="edu">
+<li><span class="when">2026–2030</span><div><h3>B.Tech, Civil Engineering</h3><p>School of Studies and Technology, GGV, Bilaspur, Chhattisgarh</p></div><span class="tag">Pursuing</span></li>
+<li><span class="when">2025</span><div><h3>Intermediate (Class 12)</h3><p>Central Board of Secondary Education (CBSE)</p></div><span class="score">80%</span></li>
+</ol>
+</section>
+
+<section id="interests">
+<h2>Fields of interest</h2>
+<div class="interests">
+<article><h3>Artificial Intelligence</h3><p>How machines learn, and how AI can change the way we study, work and build.</p></article>
+<article><h3>Emerging Technologies</h3><p>New and evolving tools, and the problems they might solve.</p></article>
+<article><h3>Science</h3><p>Understanding the natural world through evidence and experiment.</p></article>
+</div>
+</section>
+</main>
+
+<footer><span>Raunak Kumar</span><button class="motion" id="motion" type="button">Pause motion</button><span>Gayaji, Bihar, India</span></footer>
+</div>
+<script>
+(()=>{
+const $=s=>document.querySelectorAll(s),root=document.documentElement,
+still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const track=document.getElementById('track');track.innerHTML+=track.innerHTML;
+const bar=document.querySelector('.bar');
+const prog=()=>{const m=root.scrollHeight-innerHeight;bar.style.transform=`scaleX(${m>0?scrollY/m:0})`};
+addEventListener('scroll',prog,{passive:true});prog();
+$('.interests article').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}));
+const btn=document.getElementById('motion');let paused=false;
+btn.onclick=()=>{paused=!paused;root.classList.toggle('paused',paused);btn.textContent=paused?'Play motion':'Pause motion'};
+if(still)return;
+const h=document.querySelector('h1');h.setAttribute('aria-label','Raunak Kumar');let n=0;
+$('h1 span').forEach(s=>{s.setAttribute('aria-hidden','true');s.innerHTML=[...s.textContent].map(c=>`<i class="ch" style="font-style:normal;animation-delay:${n++*60}ms">${c}</i>`).join('')});
+const words=['Artificial Intelligence','New Technologies','Science'],el=document.getElementById('word');
+let w=0,len=words[0].length,dir=-1;
+(function type(){let wait=dir>0?80:40;
+if(!paused){len+=dir;el.textContent=words[w].slice(0,len);
+if(len===words[w].length){dir=-1;wait=1600}else if(len===0){dir=1;w=(w+1)%words.length}}
+setTimeout(type,wait)})();
+if(!('IntersectionObserver' in window))return;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const t=e.target;
+t.animate([{opacity:0,transform:'translateY(40px)'},{opacity:1,transform:'none'}],{duration:700,delay:+t.dataset.d||0,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'});
+const s=t.querySelector('.score');if(s){const t0=performance.now();const f=now=>{const p=Math.max(0,Math.min(1,(now-t0)/1200));s.textContent=Math.round(80*p)+'%';if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}}),{threshold:.15});
+$('section h2,section>p,.edu li,.interests article').forEach((t,i)=>{if(t.matches('article'))t.dataset.d=(i%3)*120;io.observe(t)});
+})();
+</script>
